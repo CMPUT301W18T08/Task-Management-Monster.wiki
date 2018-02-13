@@ -3,7 +3,7 @@ Title
 
 | Use Case 1        | AddNewTask                               |
 | -------------     |:---------------------------------:|
-| Related User Story        | right-aligned                     |
+| Related User Story        | US 01.01.01                    |
 | Participating Actors          | centered                          |
 | Goal     | are neat                          |
 | Trigger     | are neat                          |
@@ -15,7 +15,7 @@ Title
 ------
 | Use Case 2        | ViewTask                               |
 | -------------     |:---------------------------------:|
-| Related User Story        | right-aligned                     |
+| Related User Story        | US 01.02.01   US 01.03.01                 |
 | Participating Actors          | centered                          |
 | Goal     | are neat                          |
 | Trigger     | are neat                          |
@@ -27,7 +27,7 @@ Title
 ------
 | Use Case 3        | ModifyTask                               |
 | -------------     |:---------------------------------:|
-| Related User Story        | right-aligned                     |
+| Related User Story        | US 01.02.01  US 01.03.01                     |
 | Participating Actors          | centered                          |
 | Goal     | are neat                          |
 | Trigger     | are neat                          |
@@ -39,7 +39,7 @@ Title
 ------
 | Use Case 4        | DeleteTask                               |
 | -------------     |:---------------------------------:|
-| Related User Story        | right-aligned                     |
+| Related User Story        | US 01.04.01                     |
 | Participating Actors          | centered                          |
 | Goal     | are neat                          |
 | Trigger     | are neat                          |
