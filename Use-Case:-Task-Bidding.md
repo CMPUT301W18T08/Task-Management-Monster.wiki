@@ -2,124 +2,63 @@
 
 -------------------
 
-UC 05.01.01 
-
-Use Case Name:
-SearchBidForTask
-
-Participating Actors:
-A task provider (primary)
-
-Goal:
-The task provider bid on a chosen task
-
-Trigger:
-The task provider click a task in the list of search result of task
-
-Precondition:
-The task provider know which task he wants to bid and the monetary amount.
-
-Postcondition:
-On success, the task provider add a new bid on the chosen task with specific amount, and add it to his task list. 
-
-Basic Flow:
-1. The system prompts tasks in the search result in the task list.
-2. The task provider chose the task in the search list.
-3. System prompts the detail information of the chosen task, and provide option for bids and amount the task provider want to bids.
-4. The task provider enter the amount he wants to bid for this task and chooses bid button.
-5. System record the new bid and add it into the task provider’s my bid list.
-6. System set the task into bided status if not already in this status.
+| UC 05.01.01       | SearchBidForTask                 |
+| -------------     |:---------------------------------|
+| Related User Story        | US: 05.01.01                    |
+| Participating Actors          | A task provider (primary)                          |
+| Goal     | The task provider bid on a chosen task                          |
+| Trigger     | The task provider click a task in the list of search result of task   |
+| PreConditions     | The task provider know which task he wants to bid and the monetary amount.       |
+| PostConditions     | On success, the task provider add a new bid on the chosen task with specific amount, and add it to his task list. |
+| Basic Flow     | 1. The system prompts tasks in the search result in the task list.                          |
+|| 2. The task provider chose the task in the search list.|
+|| 3. System prompts the detail information of the chosen task, and provide option for bids and amount the task provider want to bids.|
+|| 4. The task provider enter the amount he wants to bid for this task and chooses bid button.|
+|| 5. System record the new bid and add it into the task provider’s my bid list.|
+|| 6. System set the task into bided status if not already in this status.|
 
 -------------------
 
-UC 05.02.01
-
-User Case Name:
-ProviderViewBidTask
-
-Participating Actors:
-The task provider (primary)
-
-Goal:
-The task provider view a list of task he bid on with summary information listed for each task.
-
-Trigger:
-The task provider click the button (not yet decided the name) for view his bided task.
-
-Precondition:
-The task provider is currently in the ‘my task’ activity.
-
-Postcondition:
-On success, the list of task bided by the task provider along the information is displayed.
-
-Basic Flow:
-1. The task provider click the view my bided task button (currently named ‘my provide task’).
-2. The System lists all tasked bided by the task provider, with each task’s username, title, status, lowest bid and the task provider’s bid.
+| UC 05.02.01       | ProviderViewBidTask              |
+| -------------     |:---------------------------------|
+| Related User Story        | US: 05.02.01                    |
+| Participating Actors          | The task provider (primary)                          |
+| Goal     | The task provider view a list of task he bid on with summary information listed for each task.                          |
+| Trigger     | The task provider click the button (not yet decided the name) for view his bided task.   |
+| PreConditions     | The task provider is currently in the ‘my task’ activity.       |
+| PostConditions     | On success, the list of task bided by the task provider along the information is displayed. |
+| Basic Flow     | 1. The task provider click the view my bided task button (currently named ‘my provide task’).                          |
+|| 2. The System lists all tasked bided by the task provider, with each task’s username, title, status, lowest bid and the task provider’s bid.|
 
 -------------------
 
-UC 05.04.01
-
-User Case Name:
-RequesterViewBidTask
-
-Participating Actors:
-A task requester (primary)
-
-Goal:
-The task requester view a list of task he post that currently in the status bided.
-
-Trigger:
-The task requester click the button (not yet decided the name) for view his task that has at least one bid.
-
-Precondition:
-The task requester is currently in the ‘my task’ activity.
-
-Postcondition:
-On success, the task requester view a list of tasks that he requested and already in the bided status.
-
-Basic Flow:
-1. Task requesters choose the button to view the tasks he requested and currently has one or more bid (name not yet decided).
-2. The System list all the task requester’s tasks that has one or more bid on it.
+| UC 05.04.01       | RequesterViewBidTask             |
+| -------------     |:---------------------------------|
+| Related User Story        | US: 05.04.01                    |
+| Participating Actors          | A task requester (primary)                          |
+| Goal     | The task requester view a list of task he post that currently in the status bided.                          |
+| Trigger     | The task requester click the button (not yet decided the name) for view his task that has at least one bid.   |
+| PreConditions     | The task requester is currently in the ‘my task’ activity.       |
+| PostConditions     | On success, the task requester view a list of tasks that he requested and already in the bided status. |
+| Basic Flow     | 1. Task requesters choose the button to view the tasks he requested and currently has one or more bid (name not yet decided).                          |
+|| 2. The System list all the task requester’s tasks that has one or more bid on it.|
 
 -------------------
 
-UC 05.05.01
-
-User Case Name:
-RequesterViewBidDetail
-
-Participating Actors:
-A task requester (primary)
-
-Goal:
-The task requester views the detail information of one of his requested that has at least one bid.
-
-Trigger:
-The task requester click one of his task in the list of task requested by him in bided status.
-
-Precondition:
-The task requester know which task he wants to view.
-
-Postcondition:
-On success, the task requester see the every detail information of tasked he requested in bided status, including a list of every bid for this task.
-
-Basic Flow:
-1. The system list all of the task requester’s task in bided status.
-2. The task requester click the task he wants to view.
-3. The system print the information, including list of bid for this task.
+| UC 05.05.01       | RequesterViewBidDetail           |
+| -------------     |:---------------------------------|
+| Related User Story        | US: 05.05.01                    |
+| Participating Actors          | A task requester (primary)                          |
+| Goal     | The task requester views the detail information of one of his requested that has at least one bid.                          |
+| Trigger     | The task requester click one of his task in the list of task requested by him in bided status.   |
+| PreConditions     | The task requester know which task he wants to view.       |
+| PostConditions     | On success, the task requester see the every detail information of tasked he requested in bided status, including a list of every bid for this task. |
+| Basic Flow     | 1. The system list all of the task requester’s task in bided status.                          |
+|| 2. The task requester click the task he wants to view.|
+|| 3. The system print the information, including list of bid for this task.|
 
 -------------------
 
-UC 05.07.01
-
-User Case Name:
-RequesterDeclineBid
-
-Participating Actors:
-The task requester  (primary)
-
--------
 
 | UC 05.07.01       | RequesterDeclineBid              |
 | -------------     |:---------------------------------|
