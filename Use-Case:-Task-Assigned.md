@@ -41,5 +41,4 @@
 | PreConditions     | The task requester is currently in the ‘my task’ activity.      |
 | PostConditions     | On success, the list of task requester’s task that in assigned status along the information is displayed.|
 | Basic Flow     | 1. The task requester click the view requester assigned task button (currently named)                          |
-|| 2. The system lists all task requester’s task in assigned status with information in a list, include 
-ask provider username, title, status, and accepted bid|
+|| 2. The system lists all task requester’s task in assigned status with information in a list, include provider username, title, status, and accepted bid|
