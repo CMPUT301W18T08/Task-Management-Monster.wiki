@@ -119,20 +119,18 @@ RequesterDeclineBid
 Participating Actors:
 The task requester  (primary)
 
-Goal:
-The task requester decline a bid on one of his request task.
+-------
 
-Trigger:
-The task requester click a bid in the list in detail information of his task.
-
-Precondition:
-The task has at least one bid and the task requester know which bid he what to decline.
-
-Postcondition:
-On success, the system delete the bid on this task
-
-Basic Flow:
-1. The task requester click a bid in the list of bid of one of his request.
-2. The system prompts the option of operation on this bid.
-3. The task requester choose the decline button.
-4. The system delete the bid.
+| UC 05.07.01       | RequesterDeclineBid              |
+| -------------     |:---------------------------------|
+| Related User Story        | US: 05.07.01                    |
+| Participating Actors          | The task requester  (primary)                          |
+| Goal     | The task requester decline a bid on one of his request task                          |
+| Trigger     | The task requester click a bid in the list in detail information of his task.   |
+| PreConditions     | The task has at least one bid and the task requester know which bid he what to decline.      |
+| PostConditions     | On success, the system delete the bid on this task|
+| Basic Flow     | 1. The task requester click a bid in the list of bid of one of his request.                          |
+|| 2. The system prompts the option of operation on this bid.|
+|| 3. The task requester choose the decline button.|
+|| 4. The system delete the bid.|
+----------
