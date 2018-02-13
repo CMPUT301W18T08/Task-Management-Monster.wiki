@@ -30,7 +30,7 @@ Basic Flow:
 5. System record the new bid and add it into the task provider’s my bid list.
 6. System set the task into bided status if not already in this status.
 
-
+-------------------
 
 UC 05.02.01
 
