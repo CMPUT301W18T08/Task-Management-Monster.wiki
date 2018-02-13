@@ -53,8 +53,8 @@ Postcondition:
 On success, the list of task bided by the task provider along the information is displayed.
 
 Basic Flow:
-The task provider click the view my bided task button (currently named ‘my provide task’).
-The System lists all tasked bided by the task provider, with each task’s username, title, status, lowest bid and the task provider’s bid.
+1. The task provider click the view my bided task button (currently named ‘my provide task’).
+2. The System lists all tasked bided by the task provider, with each task’s username, title, status, lowest bid and the task provider’s bid.
 
 -------------------
 
@@ -79,8 +79,8 @@ Postcondition:
 On success, the task requester view a list of tasks that he requested and already in the bided status.
 
 Basic Flow:
-Task requesters choose the button to view the tasks he requested and currently has one or more bid (name not yet decided).
-The System list all the task requester’s tasks that has one or more bid on it.
+1. Task requesters choose the button to view the tasks he requested and currently has one or more bid (name not yet decided).
+2. The System list all the task requester’s tasks that has one or more bid on it.
 
 -------------------
 
@@ -105,9 +105,9 @@ Postcondition:
 On success, the task requester see the every detail information of tasked he requested in bided status, including a list of every bid for this task.
 
 Basic Flow:
-The system list all of the task requester’s task in bided status.
-The task requester click the task he wants to view.
-The system print the information, including list of bid for this task.
+1. The system list all of the task requester’s task in bided status.
+2. The task requester click the task he wants to view.
+3. The system print the information, including list of bid for this task.
 
 -------------------
 
@@ -132,7 +132,7 @@ Postcondition:
 On success, the system delete the bid on this task
 
 Basic Flow:
-The task requester click a bid in the list of bid of one of his request.
-The system prompts the option of operation on this bid.
-The task requester choose the decline button.
-The system delete the bid.
+1. The task requester click a bid in the list of bid of one of his request.
+2. The system prompts the option of operation on this bid.
+3. The task requester choose the decline button.
+4. The system delete the bid.
