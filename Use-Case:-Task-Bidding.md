@@ -1,6 +1,6 @@
 (will use table later)
 
-
+-------------------
 
 UC 05.01.01 
 
@@ -56,7 +56,7 @@ Basic Flow:
 The task provider click the view my bided task button (currently named ‘my provide task’).
 The System lists all tasked bided by the task provider, with each task’s username, title, status, lowest bid and the task provider’s bid.
 
-
+-------------------
 
 UC 05.04.01
 
@@ -82,7 +82,7 @@ Basic Flow:
 Task requesters choose the button to view the tasks he requested and currently has one or more bid (name not yet decided).
 The System list all the task requester’s tasks that has one or more bid on it.
 
-
+-------------------
 
 UC 05.05.01
 
@@ -109,7 +109,7 @@ The system list all of the task requester’s task in bided status.
 The task requester click the task he wants to view.
 The system print the information, including list of bid for this task.
 
-
+-------------------
 
 UC 05.07.01
 
