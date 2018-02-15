@@ -1,6 +1,6 @@
 
 
-| Use Case 1        | ViewTaskDetail                               |
+| UC 02.01.01       | UserDetailView                   |
 | -------------     |:---------------------------------|
 | Related User Story        | US: 01.02.01,  02.01.01                   |
 | Participating Actors          | User                          |
@@ -17,7 +17,7 @@
 | Notes     |                          |
 ------
 
-| Use Case 2        | AdjustStatus                               |
+| UC 02.02.01       | (This task case will need to be changed due to serious problem)                               |
 | -------------     |:---------------------------------|
 | Related User Story        | US: 01.02.01, 02.02.01                   |
 | Participating Actors          | User                          |
