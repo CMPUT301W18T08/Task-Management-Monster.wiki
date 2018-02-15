@@ -8,3 +8,9 @@ who (the actors) + activity (which page it is in) + action (ex. AddView)
 For user:
 Clearly give the role of the user in this use case (provider / requestor), not just user.
 
+Requestor: this task is done by the task requestor
+Provider: this task is done by the task provider
+User: this task is done by both the user
+Admin: this task is done by both the 
+
+--
