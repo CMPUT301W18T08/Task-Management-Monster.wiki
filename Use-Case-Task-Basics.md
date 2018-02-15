@@ -1,7 +1,7 @@
 (will be modified)
 ======
 
-| Use Case 1        | AddNewTask                               |
+| UC 01.01.01       | AddNewTask                               |
 | -------------     |:---------------------------------|
 | Related User Story        | US: 01.01.01                    |
 | Participating Actors          | A task Requestor                          |
@@ -22,7 +22,7 @@
 || 3. Task must have an initial status|
 | Notes     |                          |
 ------
-| Use Case 2        | ViewTask                               |
+| UC 01.02.01       | ViewTask                               |
 | -------------     |:---------------------------------|
 | Related User Story        | US: 01.02.01                    |
 | Participating Actors          | The task requestor                          |
@@ -34,7 +34,7 @@
 | Constraints     | |
 | Notes     |                          |
 ------
-| Use Case 3        | ModifyTask                               |
+| UC 01.03.01       | ModifyTask                               |
 | -------------     |:---------------------------------|
 | Related User Story        | US: 01.02.01,  01.03.01                    |
 | Participating Actors          | The task requestor                          |
@@ -55,7 +55,7 @@
 || 3. Task must have an initial status|
 | Notes     | 1. If user doesn't want to make change to an information<br> he/she can simply leave it alone                          |
 ------
-| Use Case 4        | DeleteTask                               |
+| UC 01.04.01       | DeleteTask                               |
 | -------------     |:---------------------------------|
 | Related User Story        | US: 01.03.01,  01.04.01                    |
 | Participating Actors          | The task requestor                          |
