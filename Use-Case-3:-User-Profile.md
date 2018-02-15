@@ -1,0 +1,48 @@
+-------------------
+
+| UC 03.01.01       | SignUpProfile                 |
+| -------------     |:---------------------------------|
+| Related User Story        | US: 03.01.01                    |
+| Participating Actors          | User                         |
+| Goal     | User is able to sign up with a unique username and user's contact information                 |
+| Trigger     | User clicks the sign up button   |
+| PreConditions     | User has valid contact information      |
+| PostConditions     | On success, user's profile with a unique username is created |
+| Basic Flow     | 1. The system prompts user to choose between sign in and sign up                         |
+|| 2. User chooses sign up
+|| 3. The system prompts user to enter an user name and user's contact information|
+|| 4. User enters username and contact information|
+|| 5. System checks the entered username is unique or not|
+|| 6. If user name is not unique, system prompts user to enter another username. Otherwise, sign up successfully|
+
+-------------------
+-------------------
+
+| UC 03.02.01       | EditProfile              |
+| -------------     |:---------------------------------|
+| Related User Story        | US: 03.02.01                    |
+| Participating Actors          | User                         |
+| Goal     | User is able to edit contact information of user's profile                 |
+| Trigger     | User clicks the edit button in profile page  |
+| PreConditions     | User signed up successfully    |
+| PostConditions     | On success, contact information in user's profile changed |
+| Basic Flow     | 1. The system prompts user to enter new contact information                         |
+|| 2. User enters new contact information
+|| 3. User clicks save button|
+|| 4. System accepts new contact information|
+
+-------------------
+-------------------
+
+| UC 03.03.01       | RetrieveUsername                 |
+| -------------     |:---------------------------------|
+| Related User Story        | US: 03.03.01                    |
+| Participating Actors          | User                         |
+| Goal     | User is able to retrieve username and see its contact information by clicking that username        |
+| Trigger     | User clicks shown username   |
+| PreConditions     |set username as a button that links to username's profile    |
+| PostConditions     | On success, User is able to see corresponding contact information of clicked username |
+| Basic Flow     | 1. The system shows username                       |
+|| 2. User clicks username
+|| 3. The system shows the profile of clicked username|
+-------------------
