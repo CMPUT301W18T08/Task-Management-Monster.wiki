@@ -1,6 +1,6 @@
 
 
-| UC 01.01.01       | AddNewTask                               |
+| UC 01.01.01       | RequestorNewCreateTask           |
 | -------------     |:---------------------------------|
 | Related User Story        | US: 01.01.01                    |
 | Participating Actors          | A task Requestor                          |
@@ -21,7 +21,7 @@
 || 3. Task must have an initial status|
 | Notes     |                          |
 ------
-| UC 01.02.01       | ViewTask                               |
+| UC 01.02.01       | RequestorTaskView                |
 | -------------     |:---------------------------------|
 | Related User Story        | US: 01.02.01                    |
 | Participating Actors          | The task requestor                          |
@@ -33,7 +33,7 @@
 | Constraints     | |
 | Notes     |                          |
 ------
-| UC 01.03.01       | ModifyTask                               |
+| UC 01.03.01       | RequestorDetailModify            |
 | -------------     |:---------------------------------|
 | Related User Story        | US: 01.02.01,  01.03.01                    |
 | Participating Actors          | The task requestor                          |
@@ -54,7 +54,7 @@
 || 3. Task must have an initial status|
 | Notes     | 1. If user doesn't want to make change to an information<br> he/she can simply leave it alone                          |
 ------
-| UC 01.04.01       | DeleteTask                               |
+| UC 01.04.01       | RequestorDetailDeleteTask        |
 | -------------     |:---------------------------------|
 | Related User Story        | US: 01.03.01,  01.04.01                    |
 | Participating Actors          | The task requestor                          |
