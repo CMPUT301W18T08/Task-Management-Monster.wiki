@@ -16,4 +16,4 @@ Use Cases:
 
 Use Story:
 ------
-[Use Story] (https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Use-Strory)
+[Use Story](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Use-Strory)
