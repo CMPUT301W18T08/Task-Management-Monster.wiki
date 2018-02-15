@@ -1,4 +1,4 @@
-Unfinished
+Need to specified the role of user : provider and requestor!
 ======
 
 | Use Case 1        | AddNewTask                               |
