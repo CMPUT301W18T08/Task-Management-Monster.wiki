@@ -4,6 +4,8 @@ Use Cases:
 
 [Use Case 2: Task Details](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Use-Case-Task-Details)
 
+[Use Case 3: User Profile](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Use-Case:-User-Profile)
+
 [Use Case 5: Task Bidding](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Use-Case:-Task-Bidding)
 
 [Use Case 6: Task Assigned](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Use-Case:-Task-Assigned)
