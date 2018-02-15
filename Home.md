@@ -12,7 +12,7 @@ Use Cases:
 
 [Use Case 6: Task Assigned]: (https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Use-Case:-Task-Assigned)
 
-[Use case (not numbered): Main Message] (https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Use-Case:-Main-Message)
+[Use case (not numbered): Main Message]: (https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Use-Case:-Main-Message)
 
 Use Story:
 ------
