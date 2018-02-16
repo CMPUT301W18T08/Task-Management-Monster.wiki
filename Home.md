@@ -12,6 +12,7 @@ Use Cases:
 
 [Use Case 6: Task Assigned](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Use-Case:-Task-Assigned)
 [Use Case 7: Task Done](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Use-Case-07-Task-Done)
+[Use Case 8: Offline Behaviour](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Use-Case-08-Offline-Behaviour)
 [Use Case 9: Photographs](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Use-Case:-Photographs)
 
 Release Planning:
