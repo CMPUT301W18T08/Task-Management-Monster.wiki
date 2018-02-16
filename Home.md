@@ -22,6 +22,8 @@ Use Cases:
 
 [Glossary and License](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Glossary-and-license)
 
+[UI MockUp](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/UI-MockUp)
+
 Release Planning:
 ------
 [Release Planning](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Release-Planning)
