@@ -1,6 +1,6 @@
 -------------------
 
-|| Searching             |
+|| UC 04.01.01             | ProviderSearchTask |
 | -------------     |:---------------------------------|
 | Related User Story        | US: 04.01.01 and US: 04.02.01               |
 | Participating Actors          | Task provider                        |
