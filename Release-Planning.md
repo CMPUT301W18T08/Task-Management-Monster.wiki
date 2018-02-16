@@ -1,26 +1,28 @@
-Current undecided (currently use case remain the same number as the use story for better organization, the renumber will start after the collection of all use case)
+Current planning
+-------
+For part 4, the user should be able to achieve all the basic function of this app. The app should allow the user to view 
 
-[Task bid]
-------
-UC 05.01.01,
-UC 05.02.01,
-UC 05.04.01,
-UC 05.05.01,
-UC 05.07.01,
+[Login the app]
+1. create new account
+2. login with existing account
 
-[Task accept]
-------
-UC 05.06.01,
-UC 06.01.01,
-UC 06.02.01,
+[Modify profile]
+1. Modify some information about profile
 
-[Notified message]
-------
-UC 05.03.01,
+[Requestor: create new task]
+1. Create new task
 
-Use casr need be done for project part 4:
-------
+[Provider: bid on task]
+1. View a list of task
+2. View detail information of each task
+3. Bid on a chosen task
 
-Use case need be done for project part 5:
-------
-UC 05.03.01
+[Requestor: Mytask]
+1. View a list of task of the requestor
+2. View a list of task of requestor that are in status bided
+3. view a list of task of requestor that are in status accepted
+
+[Provider: Mytask]
+1. View a list of task that provider has bided and assignment
+
+[]
