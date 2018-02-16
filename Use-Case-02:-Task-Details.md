@@ -17,7 +17,9 @@
 | Notes     |                          |
 ------
 
-| UC 02.02.01       | (This task case will need to be changed due to serious problem)                               |
+(Required modified) 
+
+| UC 02.02.01       | UserDetailViewStatus                               |
 | -------------     |:---------------------------------|
 | Related User Story        | US: 01.02.01, 02.02.01                   |
 | Participating Actors          | User                          |
