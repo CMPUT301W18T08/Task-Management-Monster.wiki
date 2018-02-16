@@ -27,7 +27,7 @@ Detail of each component and corresponding use case can be view in part 4 planni
 
 Part 3 Responsibility
 ------
-* part 1:
+* part 1:Tianyi Liang(tianyi4)
 * part 2:
 * Part 3: Yuhang Xiong(yxiong4)
 * Part 4: Hanwen Yang(hyang4)
