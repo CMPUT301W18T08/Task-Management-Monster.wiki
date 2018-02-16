@@ -34,13 +34,13 @@ The project part 4 will only focus on the basic function of the project and aim 
 
 Detail component of project 4:
 -------
-[Login the app]
+**[Login the app]**
 1. create new account
      - UC 03.01.01
 2. login with existing account 
      - (required new use case)
 
-[Modify profile]
+**[Modify profile]**
 1. View one's own user information. 
      - (may required new use case)
 2. Modify some information about profile 
@@ -48,13 +48,13 @@ Detail component of project 4:
 3. view a page of a user's contact and other information after click his username
      - UC 03.03.01
 
-[Requestor: create new task]
+**[Requestor: create new task]**
 1. Create new task 
      - US 01.01.01
 
 (note: for provider and requestor, each should has independent use case for view 'mytask' list (currently named) as they are in separate activity for easier management of user's independent role as task requestor and task provider )
 
-[Provider: view and bid on task]
+**[Provider: view and bid on task]**
 1. View a list of task
      - UC 04.01.01 (currently not required keyword search, just view list. may required new use case)
 2. View detail information of each task 
@@ -62,7 +62,7 @@ Detail component of project 4:
 3. Bid on a chosen task 
      - UC 05.01.01
 
-[Requestor: Mytask]
+**[Requestor: Mytask]**
 1. View a list of task of the requestor
      - UC 01.02.01
 
@@ -71,7 +71,7 @@ Detail component of project 4:
 3. required discussion: View a list of task of requestor that are in status accepted (will discuss)
      - UC 06.02.01
 
-[Requestor: Mytask view detail]
+**[Requestor: Mytask view detail]**
 1. View detail information of the requestor
      - UC 02.01.01
      - UC 02.02.01
@@ -86,6 +86,7 @@ Detail component of project 4:
      - UC 07.02.01
 
 below three required further discussion for a extra bid detail information page
+
 6. View a list of bid of a requestor's requestor (will discuss)
      - UC 05.05.01
 7.  Decline a bid from a list of bid in detail information page of this bid (will discuss)
@@ -93,7 +94,7 @@ below three required further discussion for a extra bid detail information page
 8. accept a bid in the detail information page of a bid (will discuss)
      - UC 05.06.01
 
-[Provider: Mytask]
+**[Provider: Mytask]**
 1. View a list of task that provider bided / being assigned.
  
 2. required discussion: View a list of task that provider has bided (will discuss)
@@ -101,15 +102,15 @@ below three required further discussion for a extra bid detail information page
 3. required discussion: View a list of task that privider has assigned (will discuss)
      - UC 06.01.01
 
-[Provider: Mytask view detail]
+**[Provider: Mytask view detail]**
 1. View detail information of the provider
      - UC 02.01.01
      - UC 02.02.01
 
-The below application category will not be included in the part 4:
-     - offline behaviour
-     - Photographs
-     - Geolocation and Maps
+**The below application category will not be included in the part 4:**
+     **- offline behaviour**
+     **- Photographs**
+     **- Geolocation and Maps**
 
 ------
 Some thought about rule for naming the task case:
