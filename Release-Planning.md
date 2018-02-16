@@ -145,7 +145,7 @@ below three required further discussion for a extra bid detail information page
 
 Project part 5 planning
 ------
-For project part 5, the team will working on the all leftover and more complex function that are not include in the part 4, as well as provide the better user control and intereaction will 
+For project part 5, the team will working on the all leftover and more complex function that are not include in the part 4, as well as provide the better user control and convenient application. As well as the working on the art work.
 
 ------
 Some thought about rule for naming the task case:
