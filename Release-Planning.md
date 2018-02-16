@@ -30,7 +30,7 @@ Part 3 Responsibility
 * part 1:
 * part 2:
 * Part 3: Yuhang Xiong(yxiong4)
-* Part 4: 
+* Part 4: Hanwen Yang(hyang4)
 * Part 5: Xixuan Song (xixuan)
 * part 6: Xiang Fan (xf4)
 
