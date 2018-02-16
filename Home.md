@@ -24,7 +24,7 @@ UI MockUp and StoryBoard
 ------------
 [UI MockUp](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/UI-MockUp)
 
-[StoryBoard] (https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/UI-StoryBoard)
+[StoryBoard](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/UI-StoryBoard)
 ------------
 Glossary and information sources
 ------------
