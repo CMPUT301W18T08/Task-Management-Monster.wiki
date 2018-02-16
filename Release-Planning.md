@@ -23,9 +23,18 @@ optional:
 2. Requestor views separate list of requested, bided, and accepted task in my task
 3. Provider views separate list of bided, accepted task in my task
 
-For **[Requestor: create new task]** will be used as an example and demonstration to be done together by all team member in this weekend's meeting. UML diagram and test case will be finished during the meeting.
-
 Detail of each component and corresponding use case can be view in part 4 planning.
+
+For cooperation, each person is responsible for:
+part 1:
+part 2:
+Part 3:
+Part 4:
+Part 5:
+part 6:
+
+**Note**: For **[Requestor: create new task]** will be used as an example and demonstration to be done together by all team member in this weekend's meeting. UML diagram and test case will be finished during the meeting.
+
 
 Project part 4 planning
 ------
