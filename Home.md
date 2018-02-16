@@ -19,13 +19,13 @@ Use Cases:
 [Use Case 9: Photographs](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Use-Case-09:-Photographs)
 
 [Use case 10: Geolocation and Maps](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Use-Case-10:-Geolocation-and-Maps)
-------------
+
 UI MockUp and StoryBoard
 ------------
 [UI MockUp](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/UI-MockUp)
 
 [StoryBoard](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/UI-StoryBoard)
-------------
+
 Glossary and information sources
 ------------
 [Glossary and License](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Glossary-and-license)
