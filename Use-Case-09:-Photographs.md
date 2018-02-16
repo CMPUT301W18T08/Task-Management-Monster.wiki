@@ -18,7 +18,7 @@
 || 8.The task requestor already finish all the necessary part to create a new task|
 | Exception     | 5.1 if photograph is not within constrain, the system will not store the photograph and send a error message to the task requestor.|
 
-| UC 09.02.01       | UserTaskDetailViewPhoto          |
+| UC 09.02.01       | UserDetailViewPhoto          |
 | -------------     |:---------------------------------|
 | Related User Story        | US: 09.02.01                    |
 | Participating Actors          | A user (primary)                          |
