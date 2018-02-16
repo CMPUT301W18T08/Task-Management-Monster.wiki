@@ -142,6 +142,12 @@ below three required further discussion for a extra bid detail information page
      **- Geolocation and Maps**
 
 ------
+
+Project part 5 planning
+------
+For project part 5, the team will working on the all leftover and more complex function that are not include in the part 4, as well as provide the better user control and intereaction will 
+
+------
 Some thought about rule for naming the task case:
 
 who (user / requestor / provider)
