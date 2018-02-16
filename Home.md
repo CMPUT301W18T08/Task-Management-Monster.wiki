@@ -16,7 +16,7 @@ Use Cases:
 
 [Use Case 8: Offline Behaviour](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Use-Case-08-Offline-Behaviour)
 
-[Use Case 9: Photographs](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Use-Case:-Photographs)
+[Use Case 9: Photographs](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Use-Case-09:-Photographs)
 
 Release Planning:
 ------
