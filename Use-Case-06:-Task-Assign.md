@@ -1,6 +1,6 @@
 
 
-| UC 06.01.01       | ProviderViewAssignTask           |
+| UC 06.01.01       | ProviderTaskAssignTask           |
 | -------------     |:---------------------------------|
 | Related User Story        | US: 06.01.01                    |
 | Participating Actors          | The task provider (primary)                          |
@@ -13,7 +13,7 @@
 
 ----------
 
-| UC 06.02.01       | RequesterViewAssignTask          |
+| UC 06.02.01       | RequesterTaskAssignTask          |
 | -------------     |:---------------------------------|
 | Related User Story        | US: 06.02.01                    |
 | Participating Actors          | The task requester (primary)                          |
