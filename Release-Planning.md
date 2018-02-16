@@ -5,8 +5,29 @@
 
 Project part 3 planning
 ------
-(will be discussed at Friday)
+For project part 3, our goal is to finish the Object-Oriented Analysis and Design of the project using UML class diagram while focusing on the most important class (as described as our focus in part 4 planning), as well as provide new task case for each use class described in the UML diagram.
 
+
+For this part, we will divided the project as components, each team member is responsible for finishing the Object-Oriented Analysis and Design of the project using UML class diagram, provide note for classes and inferences that have purpose not clear, as well as provide test case for critical function for each class.
+
+If possible, it is highly recommended to construct and provide a functional UI for corresponding class in the responsible component, it will be more helpful to create a UML diagram and provide test case. And release pressure from the part 4 programming task.
+
+The Part 3 is divided into following component:
+1. User information: [Login the app], [Modify profile]
+2. Provider bid task: [Provider: view and bid on task]
+3.[Requestor: Mytask]
+4.[Requestor: Mytask view detail]
+5.[Provider: Mytask]
+6.[Provider: Mytask view detail]
+
+optional:
+1. Requestor views detail information of bid in one of this task and more operation on it
+2. Requestor views separate list of requested, bided, and accepted task in my task
+3. Provider views separate list of bided, accepted task in my task
+
+[Requestor: create new task]
+
+Detail of each component and corresponding use case can be view in part 4 planning.
 
 Project part 4 planning
 ------
