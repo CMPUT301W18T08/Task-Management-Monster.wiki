@@ -1,5 +1,3 @@
-// will be rewritten tonight. see you Friday.
-
 # Project part 2 planning
 
 
@@ -15,17 +13,17 @@ If possible, it is highly recommended to construct and provide a functional UI f
 The Part 3 is divided into following component:
 1. User information: [Login the app], [Modify profile]
 2. Provider bid task: [Provider: view and bid on task]
-3.[Requestor: Mytask]
-4.[Requestor: Mytask view detail]
-5.[Provider: Mytask]
-6.[Provider: Mytask view detail]
+3. Requestor view list of task in Mytask: [Requestor: Mytask]
+4. Requestor view detail task in Mytask: [Requestor: Mytask view detail]
+5. Provider view list of task in Mytask: [Provider: Mytask]
+6. Provider view detail task in Mytask: [Provider: Mytask view detail]
 
 optional:
 1. Requestor views detail information of bid in one of this task and more operation on it
 2. Requestor views separate list of requested, bided, and accepted task in my task
 3. Provider views separate list of bided, accepted task in my task
 
-[Requestor: create new task]
+For **[Requestor: create new task]** will be used as an example and demonstration to be done together by all team member in this weekend's meeting. UML diagram and test case will be finished during the meeting.
 
 Detail of each component and corresponding use case can be view in part 4 planning.
 
