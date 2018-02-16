@@ -1,10 +1,11 @@
-// will be rewritten tonight.
+// will be rewritten tonight. see you Friday.
 
 # Project part 2 planning
 
 
 Project part 3 planning
 ------
+(will be discussed at Friday)
 
 
 Project part 4 planning
@@ -31,29 +32,94 @@ The project part 4 will only focus on the basic function of the project and aim 
 
 (The above information may change during the meeting between the goups)
 
-The project 4 will include:
+Detail component of project 4:
 -------
 [Login the app]
 1. create new account
-2. login with existing account
+     - UC 03.01.01
+2. login with existing account 
+     - (required new use case)
 
 [Modify profile]
-1. Modify some information about profile
+1. View one's own user information. 
+     - (may required new use case)
+2. Modify some information about profile 
+     - UC 03.02.01
+3. view a page of a user's contact and other information after click his username
+     - UC 03.03.01
 
 [Requestor: create new task]
-1. Create new task
+1. Create new task 
+     - US 01.01.01
 
-[Provider: bid on task]
+(note: for provider and requestor, each should has independent use case for view 'mytask' list (currently named) as they are in separate activity for easier management of user's independent role as task requestor and task provider )
+
+[Provider: view and bid on task]
 1. View a list of task
-2. View detail information of each task
-3. Bid on a chosen task
+     - UC 04.01.01 (currently not required keyword search, just view list. may required new use case)
+2. View detail information of each task 
+     - UC 05.02.01
+3. Bid on a chosen task 
+     - UC 05.01.01
 
 [Requestor: Mytask]
 1. View a list of task of the requestor
-2. View a list of task of requestor that are in status bided
-3. view a list of task of requestor that are in status accepted
+     - UC 01.02.01
+(required discussion: View a list of task of requestor that are in status bided)
+     - UC 05.04.01
+(required discussion: View a list of task of requestor that are in status accepted)
+     - UC 06.02.01
+
+[Requestor: Mytask view detail]
+1. View detail information of the requestor
+     - UC 02.01.01
+     - UC 02.02.01
+2. Modify the information of an requestor's task
+     - UC 01.03.01
+3. Delete an requestor's task
+     - UC 01.04.01
+4. View a list of bid for a bided status task
+     - UC 05.04.01
+5. Set the status of a assigned task to done or requested (requestor change status)
+     - UC 07.01.01
+     - UC 07.02.01
+
+(below three required further discussion for a extra bid detail information page)
+6. View a list of bid of a requestor's requestor
+     - UC 05.05.01
+7.  Decline a bid from a list of bid in detail information page of this bid
+     - UC 05.07.01
+8. accept a bid in the detail information page of a bid
+     - UC 05.06.01
 
 [Provider: Mytask]
-1. View a list of task that provider has bided and assignment
+1. View a list of task that provider bided / being assigned.
+ 
+(required discussion: View a list of task that provider has bided)
+     - UC 05.02.01
+(required discussion: View a list of task that privider has assigned)
+     - UC 06.01.01
 
-[]
+[Provider: Mytask view detail]
+1. View detail information of the provider
+     - UC 02.01.01
+     - UC 02.02.01
+
+The below application category will not be included in the part 4:
+     - offline behaviour
+     - Photographs
+     - Geolocation and Maps
+
+------
+Some thought about rule for naming the task case:
+
+who (user / requestor / provider)
++
+Activity
++
+Description of the action
+
+Activity include:
+Detail: view detail of a task
+Main: main page
+(will added after discusstion)
