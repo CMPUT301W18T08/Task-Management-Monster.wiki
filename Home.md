@@ -10,7 +10,7 @@ Use Cases:
 
 [Use Case 5: Task Bidding](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Use-Case-05:-Task-Bidding)
 
-[Use Case 6: Task Assigned](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Use-Case:-Task-Assigned)
+[Use Case 6: Task Assigned](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Use-Case-06:-Task-Assign)
 
 [Use Case 7: Task Done](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Use-Case-07-Task-Done)
 
