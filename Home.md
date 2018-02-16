@@ -18,6 +18,10 @@ Use Cases:
 
 [Use Case 9: Photographs](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Use-Case-09:-Photographs)
 
+[Use case 10: Geolocation and Maps](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Use-Case-10:-Geolocation-and-Maps)
+
+
+
 Release Planning:
 ------
 [Release Planning](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Release-Planning)
