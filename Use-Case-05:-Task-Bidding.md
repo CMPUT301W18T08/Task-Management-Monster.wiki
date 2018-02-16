@@ -2,7 +2,7 @@
 
 -------------------
 
-| UC 05.01.01       | SearchBidForTask                 |
+| UC 05.01.01       | ProviderSearchBidForTask                 |
 | -------------     |:---------------------------------|
 | Related User Story        | US: 05.01.01                    |
 | Participating Actors          | A task provider (primary)                          |
@@ -19,7 +19,7 @@
 
 -------------------
 
-| UC 05.02.01       | ProviderViewBidTask              |
+| UC 05.02.01       | ProviderDetailBidTask              |
 | -------------     |:---------------------------------|
 | Related User Story        | US: 05.02.01                    |
 | Participating Actors          | The task provider (primary)                          |
@@ -32,7 +32,7 @@
 
 -------------------
 
-| UC 05.03.01       | MainNotifiedNewBid               |
+| UC 05.03.01       | UserMainNotifiedNewBid               |
 | -------------     |:---------------------------------|
 | Related User Story        | US: 05.03.01                    |
 | Participating Actors          | A task requester (primary)                          |
@@ -48,7 +48,7 @@
 
 ------
 
-| UC 05.04.01       | RequesterViewBidTask             |
+| UC 05.04.01       | RequesterDetailBidTask             |
 | -------------     |:---------------------------------|
 | Related User Story        | US: 05.04.01                    |
 | Participating Actors          | A task requester (primary)                          |
@@ -61,7 +61,7 @@
 
 -------------------
 
-| UC 05.05.01       | RequesterViewBidDetail           |
+| UC 05.05.01       | RequesterDetailBidDetail           |
 | -------------     |:---------------------------------|
 | Related User Story        | US: 05.05.01                    |
 | Participating Actors          | A task requester (primary)                          |
@@ -76,7 +76,7 @@
 -------------------
 
 
-| UC 05.07.01       | RequesterDeclineBid              |
+| UC 05.07.01       | RequesterDetailDeclineBid              |
 | -------------     |:---------------------------------|
 | Related User Story        | US: 05.07.01                    |
 | Participating Actors          | The task requester  (primary)                          |
@@ -91,7 +91,7 @@
 ----------
 
 
-| UC 05.06.01       | RequesterAcceptBid               |
+| UC 05.06.01       | RequesterDetailAcceptBid               |
 | -------------     |:---------------------------------|
 | Related User Story        | US: 05.06.01                    |
 | Participating Actors          | A task requester  (primary)                          |
