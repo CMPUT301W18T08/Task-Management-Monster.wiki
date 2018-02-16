@@ -1,6 +1,6 @@
 -------------------
 
-| UC 03.01.01       | SignUpProfile                 |
+| UC 03.01.01       | UserloginSignUp                 |
 | -------------     |:---------------------------------|
 | Related User Story        | US: 03.01.01                    |
 | Participating Actors          | User                         |
@@ -18,7 +18,7 @@
 -------------------
 -------------------
 
-| UC 03.02.01       | EditProfile              |
+| UC 03.02.01       | UserSetEditProfile              |
 | -------------     |:---------------------------------|
 | Related User Story        | US: 03.02.01                    |
 | Participating Actors          | User                         |
@@ -34,7 +34,7 @@
 -------------------
 -------------------
 
-| UC 03.03.01       | RetrieveUsername                 |
+| UC 03.03.01       | UserLoginRtrieveName                 |
 | -------------     |:---------------------------------|
 | Related User Story        | US: 03.03.01                    |
 | Participating Actors          | User                         |
