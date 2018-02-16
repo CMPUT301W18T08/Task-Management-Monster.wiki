@@ -20,7 +20,7 @@ Use Cases:
 
 [Use case 10: Geolocation and Maps](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Use-Case-10:-Geolocation-and-Maps)
 
-[License](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/License)
+[Glossary and License](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Glossary-and-license)
 
 Release Planning:
 ------
