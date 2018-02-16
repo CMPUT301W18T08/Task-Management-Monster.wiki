@@ -6,7 +6,7 @@ Use Cases:
 
 [Use Case 3: User Profile](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Use-Case-03:-User-Profile)
 
-[Use Case 4: Searching](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Use-Case:-Searching)
+[Use Case 4: Searching](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Use-Case-04:-Searching)
 
 [Use Case 5: Task Bidding](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Use-Case:-Task-Bidding)
 
