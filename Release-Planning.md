@@ -31,7 +31,7 @@ Part 3 Responsibility
 * part 2:
 * Part 3:
 * Part 4:
-* Part 5:
+* Part 5: Xixuan Song (xixuan)
 * part 6: Xiang Fan (xf4)
 
 **Note**: For **[Requestor: create new task]** will be used as an example and demonstration to be done together by all team member in this weekend's meeting. UML diagram and test case will be finished during the meeting.
