@@ -17,6 +17,22 @@ User: <br>
 People that use this app.  One can act as task requesters or task providers depends on role he/she wants to play<br>
 
 ---------
+Task Assigned: <br>
+A task status assigned by task requester indicates that the task is already taken by a task provider to finish.
+
+---------
+Task Requested: <br>
+A task status assigned by task requester indicates that no task provider bided for the task.
+
+--------
+Task Done: <br>
+A task status assigned by task requester indicates that task is finished already.
+
+--------
+Task Bidded: <br>
+A task status assigned by task requester indicates that at least one task provider bid for the task.
+
+--------
 License
 ---------
 Copyright 2018 Wenhan Yang, Hanwen Yang, Tianyi Liang, Xixuan Song, Xiang Fan, Yuhang Xiong
