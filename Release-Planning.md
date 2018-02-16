@@ -66,9 +66,9 @@ Detail component of project 4:
 1. View a list of task of the requestor
      - UC 01.02.01
 
-required discussion: View a list of task of requestor that are in status bided
+2. required discussion: View a list of task of requestor that are in status bided (will discuss)
      - UC 05.04.01
-required discussion: View a list of task of requestor that are in status accepted
+3. required discussion: View a list of task of requestor that are in status accepted (will discuss)
      - UC 06.02.01
 
 [Requestor: Mytask view detail]
@@ -86,19 +86,19 @@ required discussion: View a list of task of requestor that are in status accepte
      - UC 07.02.01
 
 below three required further discussion for a extra bid detail information page
-6. View a list of bid of a requestor's requestor
+6. View a list of bid of a requestor's requestor (will discuss)
      - UC 05.05.01
-7.  Decline a bid from a list of bid in detail information page of this bid
+7.  Decline a bid from a list of bid in detail information page of this bid (will discuss)
      - UC 05.07.01
-8. accept a bid in the detail information page of a bid
+8. accept a bid in the detail information page of a bid (will discuss)
      - UC 05.06.01
 
 [Provider: Mytask]
 1. View a list of task that provider bided / being assigned.
  
-required discussion: View a list of task that provider has bided
+2. required discussion: View a list of task that provider has bided (will discuss)
      - UC 05.02.01
-required discussion: View a list of task that privider has assigned
+3. required discussion: View a list of task that privider has assigned (will discuss)
      - UC 06.01.01
 
 [Provider: Mytask view detail]
