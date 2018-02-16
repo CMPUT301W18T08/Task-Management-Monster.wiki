@@ -73,23 +73,7 @@
 || 2. The task requester click the task he wants to view.|
 || 3. The system print the information, including list of bid for this task.|
 
--------------------
-
-
-| UC 05.07.01       | RequesterDetailDeclineBid              |
-| -------------     |:---------------------------------|
-| Related User Story        | US: 05.07.01                    |
-| Participating Actors          | The task requester  (primary)                          |
-| Goal     | The task requester decline a bid on one of his request task                          |
-| Trigger     | The task requester click a bid in the list in detail information of his task.   |
-| PreConditions     | The task has at least one bid and the task requester know which bid he what to decline.      |
-| PostConditions     | On success, the system delete the bid on this task|
-| Basic Flow     | 1. The task requester click a bid in the list of bid of one of his request.                          |
-|| 2. The system prompts the option of operation on this bid.|
-|| 3. The task requester choose the decline button.|
-|| 4. The system delete the bid.|
-----------
-
+-------
 
 | UC 05.06.01       | RequesterDetailAcceptBid               |
 | -------------     |:---------------------------------|
@@ -105,3 +89,19 @@
 || 4. The system set the task’s status to assigned.|
 || 5. The system assign the task to the task provider offer the bid.|
 || 6. The system delete all other bid on this task.|
+
+-------
+
+| UC 05.07.01       | RequesterDetailDeclineBid              |
+| -------------     |:---------------------------------|
+| Related User Story        | US: 05.07.01                    |
+| Participating Actors          | The task requester  (primary)                          |
+| Goal     | The task requester decline a bid on one of his request task                          |
+| Trigger     | The task requester click a bid in the list in detail information of his task.   |
+| PreConditions     | The task has at least one bid and the task requester know which bid he what to decline.      |
+| PostConditions     | On success, the system delete the bid on this task|
+| Basic Flow     | 1. The task requester click a bid in the list of bid of one of his request.                          |
+|| 2. The system prompts the option of operation on this bid.|
+|| 3. The task requester choose the decline button.|
+|| 4. The system delete the bid.|
+----------
