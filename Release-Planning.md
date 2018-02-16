@@ -25,7 +25,8 @@ optional:
 
 Detail of each component and corresponding use case can be view in part 4 planning.
 
-For cooperation, each person is responsible for:
+Part 3 Responsibility
+------
 * part 1:
 * part 2:
 * Part 3:
