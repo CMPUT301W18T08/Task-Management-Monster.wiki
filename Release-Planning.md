@@ -26,12 +26,12 @@ optional:
 Detail of each component and corresponding use case can be view in part 4 planning.
 
 For cooperation, each person is responsible for:
-part 1:
-part 2:
-Part 3:
-Part 4:
-Part 5:
-part 6:
+* part 1:
+* part 2:
+* Part 3:
+* Part 4:
+* Part 5:
+* part 6:
 
 **Note**: For **[Requestor: create new task]** will be used as an example and demonstration to be done together by all team member in this weekend's meeting. UML diagram and test case will be finished during the meeting.
 
