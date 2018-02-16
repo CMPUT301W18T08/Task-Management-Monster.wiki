@@ -14,8 +14,6 @@ Use Cases:
 
 [Use Case 9: Photographs](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Use-Case:-Photographs)
 
-[Use case (not numbered yet): Main Message](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Use-Case:-Main-Message)
-
 Release Planning:
 ------
 [Release Planning](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Release-Planning)
