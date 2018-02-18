@@ -11,7 +11,7 @@ For this part, we will divided the project as components, each team member is re
 If possible, it is highly recommended to construct and provide a functional UI for corresponding class in the responsible component, it will be more helpful to create a UML diagram and provide test case. And release pressure from the part 4 programming task.
 
 The Part 3 is divided into following component:
-1. User information: [Login the app], [Modify profile]
+1. User information and New Request: [Login the app], [Modify profile], [Requestor: create new task]
 2. Provider bid task: [Provider: view and bid on task]
 3. Requestor view list of task in Mytask: [Requestor: Mytask]
 4. Requestor view detail task in Mytask: [Requestor: Mytask view detail]
@@ -33,8 +33,6 @@ Part 3 Responsibility
 * Part 4: Hanwen Yang(hyang4)
 * Part 5: Xixuan Song (xixuan)
 * part 6: Xiang Fan (xf4)
-
-**Note**: For **[Requestor: create new task]** will be used as an example and demonstration to be done together by all team member in this weekend's meeting. UML diagram and test case will be finished during the meeting.
 
 
 Project part 4 planning
