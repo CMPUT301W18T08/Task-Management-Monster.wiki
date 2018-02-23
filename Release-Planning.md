@@ -133,11 +133,13 @@ below three required further discussion for a extra bid detail information page
 1. View detail information of the provider
      - UC 02.01.01
      - UC 02.02.01
+     - UC 05.02.01
+     - UC 06.01.01
 
 **The below application category will not be included in the part 4:**
-     **- offline behaviour**
-     **- Photographs**
-     **- Geolocation and Maps**
+     - offline behaviour
+     - Photographs
+     - Geolocation and Maps
 
 ------
 
