@@ -37,3 +37,7 @@ Release Planning:
 Use Story:
 ------
 [Use Story](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Use-Strory)
+
+UML Diagram:
+------
+[UML Diagram](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/UML-Diagram)
