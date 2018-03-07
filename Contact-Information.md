@@ -5,7 +5,7 @@ This page is to link each member's the git username, CCID, name.
 | -------------     |:----------------  |:----------------  |
 | Xiang Fan         | xf4               | superfan1995      |
 
--
+
 
 | Name              | CCID              | Github username   |
 | -------------     |:----------------  |:----------------  |
