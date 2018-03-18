@@ -146,6 +146,20 @@ below three required further discussion for a extra bid detail information page
 Project part 5 planning
 ------
 For project part 5, the team will working on the all leftover and more complex function that are not include in the part 4, as well as provide the better user control and convenient application. As well as the working on the art work.
+Our main purpose of part 5 will focus on following tasks:
+1. Offline hehavior 👍 
+2. Photographs of user profile 👍 
+3. Geolocation and maps 👍 
+4. Notify message 👍 
+5. Keyword search 👍 
+Also, in part 5, we will keep improving our code and application structure. And creating a more convenience and user-friendly UI is in our plan of this part.
+
+
+
+
+
+
+
 
 ------
 Some thought about rule for naming the task case:
