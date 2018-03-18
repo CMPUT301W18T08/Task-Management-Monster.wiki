@@ -26,7 +26,7 @@ UI MockUp and StoryBoard
 
 [StoryBoard](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/UI-StoryBoard)
 
-Glossary and information sources
+Glossary, information Sources, Reuse Statement
 ------------
 [Glossary and License](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Glossary-and-license)
 
