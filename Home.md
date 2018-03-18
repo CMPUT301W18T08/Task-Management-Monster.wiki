@@ -28,7 +28,7 @@ UI MockUp and StoryBoard
 
 Glossary, information Sources, Reuse Statement
 ------------
-[Glossary and License](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Glossary-and-license)
+[Glossary, License, and Reuse Statement](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Glossary-and-license)
 
 Release Planning:
 ------
