@@ -152,6 +152,8 @@ Our main purpose of part 5 will focus on following tasks:
 3. Geolocation and maps 👍 
 4. Notify message 👍 
 5. Keyword search 👍 
+
+
 Also, in part 5, we will keep improving our code and application structure. And creating a more convenience and user-friendly UI is in our plan of this part.
 
 
