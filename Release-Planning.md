@@ -152,9 +152,10 @@ Our main purpose of part 5 will focus on following tasks:
 4. Notify message 👍 
 5. Keyword search 👍 
 
-Also, in part 5, we will keep improving our code and application structure. And creating a more convenience and user-friendly UI is in our plan of this part.
+Also, in part 5, we will keep improving our code and application structure. We will improve our activities in to MCV modules in order to face tackles riskers in the future, which include easier adapt and debug.And creating a more convenience and user-friendly UI is in our plan of this part.
 
-Part 5 is final stage of our project. All issues and unfinished tasks will be finished in this part.
+Part 5 is final stage of our project. All issues and unfinished tasks will be finished in this part. Time schedule will be updated after our part5 meeting.
+
 
 Detail component of project 5:
 -------
