@@ -146,18 +146,42 @@ below three required further discussion for a extra bid detail information page
 Project part 5 planning
 ------
 For project part 5, the team will working on the all leftover and more complex function that are not include in the part 4, as well as provide the better user control and convenient application. As well as the working on the art work.
+
 Our main purpose of part 5 will focus on following tasks:
-1. Offline hehavior 👍 
+1. Offline behavior 👍 
 2. Photographs of user profile 👍 
 3. Geolocation and maps 👍 
 4. Notify message 👍 
 5. Keyword search 👍 
 
-
 Also, in part 5, we will keep improving our code and application structure. And creating a more convenience and user-friendly UI is in our plan of this part.
 
+Part 5 is final stage of our project. All issues and unfinished tasks will be finished in this part.
+
+Detail component of project 5:
+-------
+**[Offline behavior]**
+See Use Case 08 Offline Behaviour
 
 
+**[Photographs of user profile]**
+
+See Use Case 9: Photographs
+
+
+**[Geolocation and maps]**
+
+See Use case 10: Geolocation and Maps
+
+
+**[Notify message]**
+
+See UC 05.03.01
+
+
+**[Keyword search]**
+
+See Use Case 4: Searching
 
 
 
