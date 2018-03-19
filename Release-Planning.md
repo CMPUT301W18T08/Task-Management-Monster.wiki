@@ -159,6 +159,7 @@ Part 5 is final stage of our project. All issues and unfinished tasks will be fi
 Detail component of project 5:
 -------
 **[Offline behavior]**
+
 See Use Case 08 Offline Behaviour
 
 
