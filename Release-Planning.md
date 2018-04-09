@@ -217,7 +217,7 @@ Check list:
 
 Commercial Video
 ------
-on Youtube [here](https://www.youtube.com/watch?v=1J1tag6ymGQ&feature=youtu.be).
+On Youtube [here](https://www.youtube.com/watch?v=1J1tag6ymGQ&feature=youtu.be).
 
 
 ------
