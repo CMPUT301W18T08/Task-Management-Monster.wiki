@@ -188,21 +188,37 @@ Final release planning:
 -------
 After a long duration of working, we achieved all required feature on our APP. Our Task Management Monster(AKA TMM) is a friendly-designed, efficient and stable task managing tool. However, the Elastic Search server is not stable, it may cause some delay on our TMM sometime.
 
-In general, we successfully make it work perfectly. 
+In general, we successfully make it work perfectly.
+ 
 Check list:
+
 1.Task Basics ✅
+
 2.Task Details ✅
+
 3.User Profile ✅
+
 4.Searching ✅
+
 5.Task Bidding ✅
+
 6.Task Assigned ✅
+
 7.Task Done ✅
+
 8.Offline Behaviour ✅
+
 9.Photographs ✅
+
 10.Geolocation and Maps ✅
+
 11.WOW Factor ✅
 
+
 Commercial video on Youtube [here](https://www.youtube.com/watch?v=1J1tag6ymGQ&feature=youtu.be).
+
+
+
 ------
 Some thought about rule for naming the task case:
 
