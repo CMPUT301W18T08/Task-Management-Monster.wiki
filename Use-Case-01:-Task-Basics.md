@@ -37,7 +37,7 @@
 ------
 | UC 01.01.02       | RequestorDescriptionLimit           |
 | -------------     |:---------------------------------|
-| Related User Story        | US: 01.01.02                    |
+| Related User Story        | US: 01.01.03                    |
 | Participating Actors          | A task Requestor                          |
 | Goal     | User cannot create a task with description more than 300 characters                          |
 | Trigger     | User click create task button   |
