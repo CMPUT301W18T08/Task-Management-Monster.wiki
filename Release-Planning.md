@@ -187,6 +187,7 @@ See Use Case 4: Searching
 Final release planning:
 -------
 After a long duration of working, we achieved all required feature on our APP. Our Task Management Monster(AKA TMM) is a friendly-designed, efficient and stable task managing tool. However, the Elastic Search server is not stable, it may cause some delay on our TMM sometime.
+
 In general, we successfully make it work perfectly. For more feature details, please see previous release planning.  
 
 ------
