@@ -14,4 +14,4 @@ Citations:
 
   6. Google PlacePicker -- https://stackoverflow.com/questions/35507410/how-to-validate-google-places-autocompletetextview (by Laxmeena)
 
- 
+  7. Offline Behaviour -- https://stackoverflow.com/questions/30343011/how-to-check-if-an-android-device-is-online (by Bidhan A)
