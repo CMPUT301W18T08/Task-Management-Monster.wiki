@@ -18,8 +18,8 @@
 | Related User Story        | US: 06.02.01                    |
 | Participating Actors          | The task requester (primary)                          |
 | Goal     | The task requester views the detail information of one of his requested that in assigned status.                          |
-| Trigger     | The task provider click the button (not yet decided the name) for view his requested task.   |
+| Trigger     | The task provider click the requester button for view his requested task.   |
 | PreConditions     | The task requester is currently in the ‘my task’ activity.      |
 | PostConditions     | On success, the list of task requester’s task that in assigned status along the information is displayed.|
-| Basic Flow     | 1. The task requester click the view requester assigned task button (currently named)                          |
+| Basic Flow     | 1. The task requester click the view requester assigned button                         |
 || 2. The system lists all task requester’s task in assigned status with information in a list, include provider username, title, status, and accepted bid|
