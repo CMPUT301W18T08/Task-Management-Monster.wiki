@@ -3,7 +3,7 @@
 | UC 01.01.01       | RequestorNewCreateTask           |
 | -------------     |:---------------------------------|
 | Related User Story        | US: 01.01.01                    |
-| Participating Actors          | A task Requestor                          |
+| Participating Actors          | A task Requester                          |
 | Goal     | Enables user to create a new task                          |
 | Trigger     | User click add task button   |
 | PreConditions     | 1. The task requestor is able to provide a title, a brief<br> description and an initial status for the task|
@@ -12,35 +12,64 @@
 || 2. A success message displayed|
 | Basic Flow     | 1. The system provides blanks for user to fill information                          |
 || 2. The task requestor fill all blanks with corresponding information|
-|| 3. The system prompts user to save change|
-|| 4. The task requestor choose to save change|
+|| 3. The system prompts user to create new task|
+|| 4. The task requester choose to create new task|
 || 5. The system display a success message telling user<br> task is successfully generated|
-|| 6. The task requestor is forced to go back to main page|
+|| 6. The task requester is forced to go back to main page|
 | Constraints     | 1. Task must have a title                          |
 || 2. Task must have a brief description|
 || 3. Task must have an initial status|
 | Notes     |                          |
 ------
-| UC 01.02.01       | RequestorTaskView                |
+| UC 01.01.02       | RequestorUsernameLimit           |
+| -------------     |:---------------------------------|
+| Related User Story        | US: 01.01.02                    |
+| Participating Actors          | A task Requestor                          |
+| Goal     | User cannot create a task with title more than 30 characters                          |
+| Trigger     | User click create task button   |
+| PreConditions     | 1. the task requester create a task with title more than 30 characters|
+| PostConditions     | 1. Task is unable to created and task requester notice that                          |
+| Basic Flow     | 1. the task requester click the create button with task with title more than 30 characters                          |
+|| 2. task is unable to created|
+|| 3. a message showed on the screen to notify the requester that the task title is more than 30 characters|
+| Constraints     | |
+| Notes     |                          |
+------
+| UC 01.01.02       | RequestorDescriptionLimit           |
+| -------------     |:---------------------------------|
+| Related User Story        | US: 01.01.02                    |
+| Participating Actors          | A task Requestor                          |
+| Goal     | User cannot create a task with description more than 300 characters                          |
+| Trigger     | User click create task button   |
+| PreConditions     | 1. the task requester create a task with description more than 300 characters|
+| PostConditions     | 1. Task is unable to created and task requester notice that                          |
+| Basic Flow     | 1. the task requester click the create button with task with description more than 300 characters                          |
+|| 2. task is unable to created|
+|| 3. a message showed on the screen to notify the requester that the task description is more than 300 characters|
+| Constraints     | |
+| Notes     |                          |
+------
+| UC 01.02.01       | RequesterTaskView                |
 | -------------     |:---------------------------------|
 | Related User Story        | US: 01.02.01                    |
-| Participating Actors          | The task requestor                          |
-| Goal     | Enables the task requestor view a list of tasks with titles and status                          |
-| Trigger     | The task requestor click myTasks   |
-| PreConditions     | 1. The task requestor added task before|
-| PostConditions     | 1. The task requestor see the titles and status of a list of his/her tasks                           |
+| Participating Actors          | The task requester                          |
+| Goal     | Enables the task requester view a list of tasks with titles and status                          |
+| Trigger     | The task requester click myTasks   |
+| PreConditions     | 1. The task requester added task before|
+| PostConditions     | 1. The task requester see the titles and status of a list of his/her tasks                           |
 | Basic Flow     | 1. The system displays titles and status of each task<br> of user in a list form|
 | Constraints     | |
 | Notes     |                          |
 ------
-| UC 01.03.01       | RequestorDetailModify            |
+| UC 01.03.01       | RequesterDetailModify            |
 | -------------     |:---------------------------------|
 | Related User Story        | US: 01.02.01,  01.03.01                    |
 | Participating Actors          | The task requestor                          |
 | Goal     | Enables user to make change to an existing task                          |
 | Trigger     | The task requestor click a task in list where titles and status<br> of a list of tasks are displayed   |
-| PreConditions     | 1. The task requestor is shown a list of all tasks he created before |
-|                   | 2. The task requestor knows which task he want to modify|
+| PreConditions     | 1. The task requester is shown a list of all tasks he created before |
+|                   | 2. The task requester knows which task he want to modify|
+|                   | 3. The task is at 'requested' status|
 | PostConditions     | 1. Task information is successfully changed and stored|
 || 2. A success message displayed|
 | Basic Flow     | 1. The system shows a list of tasks                          |
