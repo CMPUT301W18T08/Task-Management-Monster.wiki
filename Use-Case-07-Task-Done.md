@@ -19,14 +19,12 @@
 | -------------     |:---------------------------------|
 | Related User Story        | US: 07.01.01                    |
 | Participating Actors          | Requester                          |
-| Goal     | Enables user to set task status to "requested"                          |
-| Trigger     | The task is not done by provider |
-| PreConditions    | Provider has accepted the task 
-| PostConditions     | The task user chooses to set has the status requested.                            |
-| Basic Flow     | 1. User sees the notification on the main page that the task is been requested.                            
-|| 2. User clicks the task in the task list he wants to modify status.
-|| 3. The system prompts user to choose among modify, viewDetail or delete
-|| 4. User choose modify
-|| 5. The system display title, description, status, and lowest bid so far of task
-|| 6. User choose the status and change the status to "requested".   |
-| Constraints     | User must in main activity interface                          |
+| Goal     | Enables user to set an assigned task incomplete to status "requested"                          |
+| Trigger     | The task requester click the incomplete button |
+| PreConditions    | Provider has accepted the task |
+|     | Provider not complete the task| 
+| PostConditions     | The task is return to 'requested' status and no bid on it.                            |
+| Basic Flow     | 1. The task requester notice the task provider do not complete his task                             
+|| 2. the task requester click the incomplete button|
+|| 5. The system delete all bid and set the task status to 'requested'
+| Constraints     | User must in detail task activity of the corresponding task                          |
