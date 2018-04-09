@@ -2,7 +2,7 @@
 
 | UC 03.01.01       | UserloginSignUp                 |
 | -------------     |:---------------------------------|
-| Related User Story        | US: 03.01.01, 03.01.03                    |
+| Related User Story        | US: 03.01.01, US: 03.01.03                    |
 | Participating Actors          | User                         |
 | Goal     | User is able to sign up with a unique username and user's contact information                 |
 | Trigger     | User clicks the sign up button   |
