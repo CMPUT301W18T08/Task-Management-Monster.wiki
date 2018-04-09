@@ -7,11 +7,10 @@
 | PreConditions    | Provider finishes the task and sets the task's status to be done.
 | PostConditions     | The task user sets the finished task to be done.                            |
 | Basic Flow     | 1. User sees the notification on the main page that what task is done.                            
-|| 2. User clicks the task in the list he wants to modify status.
-|| 3. The system prompts user to choose among modify, viewDetail or delete
-|| 4. User choose modify
-|| 5. The system display title, description, status, and lowest bid so far of task
-|| 6. User choose the status and change the status to "done".   |
+|| 2. the requester clicks the task in the list he wants to modify status.
+|| 3. The system display title, description, status, and lowest bid so far of task
+|| 4. User click the complete button |
+|| 5. the system set the task to status 'done'|
 | Constraints     | User must in main activity interface                          |
 
 ------
