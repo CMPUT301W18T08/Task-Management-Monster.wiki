@@ -20,6 +20,8 @@ Use Cases:
 
 [Use case 10: Geolocation and Maps](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Use-Case-10:-Geolocation-and-Maps)
 
+[Use case 11: WOW Factor](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/Use-Case-11:-WOW-Factor)
+
 UI MockUp and StoryBoard
 ------------
 [UI MockUp](https://github.com/CMPUT301W18T08/Task-Management-Monster/wiki/UI-MockUp)
