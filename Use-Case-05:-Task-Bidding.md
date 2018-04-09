@@ -82,7 +82,8 @@
 | Goal     | The task requester accept a bid on one of his request task                          |
 | Trigger     | The task requester click a bid in the list in detail information of his task   |
 | PreConditions     | The task has at least one bid and the task requester know which bid he what to accept      |
-| PostConditions     | On success, the system set the task’s status to assigned, assign this task to the provider of this bid. All other bid for this task is deleted.|
+| PostConditions     | 1. On success, the system set the task’s status to assigned, assign this task to the provider of this bid. |
+|      | 2. All other bid have been declined|
 | Basic Flow     | 1. The task requester click a bid in the list of bid of one of his request.                          |
 || 2. The system prompts the option of operation on this bid.|
 || 3. The task requester choose the accept button.|
